@@ -1,0 +1,5 @@
+- [Feature Specification](https://github.com/twihno/3dprintcontroller/wiki/Featurelist)
+- [Control Specification](https://github.com/twihno/3dprintcontroller/wiki/Control-features)
+- [Dependencies](https://github.com/twihno/3dprintcontroller/wiki/Dependencies)
+- [Hardware Configuration](https://github.com/twihno/3dprintcontroller/wiki/Hardware-Configuration)
+- Software Model
