@@ -1,0 +1,4 @@
+- [Jomelo/LCDMenuLib2](https://github.com/Jomelo/LCDMenuLib2)
+- [PaulStoffregen/Encoder](https://github.com/PaulStoffregen/Encoder)
+- [Wire.h](https://www.arduino.cc/en/Reference/Wire)
+- [LiquidCrystal_I2C.h](https://www.arduino.cc/reference/en/libraries/liquidcrystal-i2c/)
